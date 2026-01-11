@@ -1,0 +1,86 @@
+<div class="min-vh-100 bg-white">
+  <header class="text-white" style="background-color: #245240;">
+    <div class="container">
+      <div class="d-flex align-items-center justify-content-between py-3">
+        <div class="d-flex align-items-center gap-3">
+          <img
+            alt="Logo"
+            class="img-fluid"
+            style="height: 48px;"
+            src="https://public.readdy.ai/ai/img_res/a817d593-4733-4f0f-afcc-f7a10bc421b0.png"
+          />
+          <div>
+            <h1 class="h5 fw-bold mb-0">Player Dashboard</h1>
+            <p class="small text-white-50 mb-0">Sports Management System</p>
+          </div>
+        </div>
+
+        <div class="d-flex align-items-center gap-3">
+          <button
+            class="btn btn-sm text-white rounded-3 d-flex align-items-center justify-content-center position-relative icon-btn"
+            style="width: 40px; height: 40px;"
+          >
+            <i class="ri-notification-3-line fs-5"></i>
+            <span class="position-absolute top-0 end-0 translate-middle p-1 bg-danger border border-0 rounded-circle"></span>
+          </button>
+          <button
+            class="btn btn-sm text-white rounded-3 d-flex align-items-center justify-content-center icon-btn"
+            style="width: 40px; height: 40px;"
+          >
+            <i class="ri-settings-3-line fs-5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container py-4">
+    <ul class="nav nav-pills gap-2 flex-nowrap overflow-auto pb-2 mb-4">
+      <li class="nav-item">
+        <a
+          routerLink="/overview"
+          routerLinkActive="active"
+          [routerLinkActiveOptions]="{ exact: true }"
+          class="nav-link px-4 py-2"
+        >Overview</a>
+      </li>
+      <li class="nav-item">
+        <a
+          routerLink="/campaigns"
+          routerLinkActive="active"
+          class="nav-link px-4 py-2"
+        >Campaigns</a>
+      </li>
+      <li class="nav-item">
+        <a
+          routerLink="/statistics"
+          routerLinkActive="active"
+          class="nav-link px-4 py-2"
+        >Statistics</a>
+      </li>
+      <li class="nav-item">
+        <a
+          routerLink="/training"
+          routerLinkActive="active"
+          class="nav-link px-4 py-2"
+        >Training</a>
+      </li>
+      <li class="nav-item">
+        <a
+          routerLink="/communication"
+          routerLinkActive="active"
+          class="nav-link px-4 py-2"
+        >Communication</a>
+      </li>
+      <li class="nav-item">
+        <a
+          routerLink="/media"
+          routerLinkActive="active"
+          class="nav-link px-4 py-2"
+        >Media</a>
+      </li>
+    </ul>
+
+    <router-outlet></router-outlet>
+  </div>
+</div>

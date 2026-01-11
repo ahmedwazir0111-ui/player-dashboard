@@ -1,0 +1,203 @@
+<section class="vstack gap-4">
+  <div class="d-flex align-items-center justify-content-between flex-wrap gap-3">
+    <h2 class="h4 fw-bold text-dark mb-0">Media &amp; Portfolio</h2>
+    <button class="btn btn-green">
+      <i class="ri-upload-line me-2"></i>Upload Media
+    </button>
+  </div>
+
+  <ul class="nav nav-pills gap-2 flex-nowrap overflow-auto pb-2">
+    <li class="nav-item">
+      <button
+        (click)="tab='all'"
+        class="nav-link px-3 py-2"
+        [ngClass]="tab==='all' ? 'active' : ''"
+      >All Media</button>
+    </li>
+    <li class="nav-item">
+      <button
+        (click)="tab='photos'"
+        class="nav-link px-3 py-2"
+        [ngClass]="tab==='photos' ? 'active' : ''"
+      >Photos</button>
+    </li>
+    <li class="nav-item">
+      <button
+        (click)="tab='videos'"
+        class="nav-link px-3 py-2"
+        [ngClass]="tab==='videos' ? 'active' : ''"
+      >Videos</button>
+    </li>
+  </ul>
+
+  <div class="card border-0 shadow-sm rounded-4">
+    <div class="card-body">
+      <h3 class="h6 fw-bold text-dark mb-3">Gallery</h3>
+
+      <div class="row g-3">
+        <div
+          *ngFor="let item of filteredMedia"
+          class="col-6 col-md-4 col-lg-3"
+        >
+          <div class="position-relative rounded-4 overflow-hidden border">
+            <img
+              [alt]="item.title"
+              class="img-fluid"
+              style="height: 160px; width: 100%; object-fit: cover;"
+              [src]="item.src"
+            />
+            <div *ngIf="item.type === 'video'" class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center" style="background-color: rgba(0, 0, 0, 0.35);">
+              <div class="rounded-circle d-flex align-items-center justify-content-center bg-white" style="width: 48px; height: 48px;">
+                <i class="ri-play-fill fs-4" style="color: #0E7A63;"></i>
+              </div>
+            </div>
+            <div class="position-absolute bottom-0 start-0 w-100 p-2 text-white" style="background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.65) 100%);">
+              <div class="small fw-semibold">{{ item.title }}</div>
+              <div class="small text-white-50">{{ item.date }}</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card border-0 shadow-sm rounded-4">
+    <div class="card-body">
+      <h3 class="h6 fw-bold text-dark mb-3">Certificates &amp; Reports</h3>
+
+      <div class="row g-3">
+        <div class="col-12 col-md-6">
+          <div class="border rounded-4 p-3 d-flex align-items-start gap-3">
+            <div class="rounded-3 d-flex align-items-center justify-content-center" style="width: 48px; height: 48px; background-color: #fef3c7;">
+              <i class="ri-award-line fs-4" style="color: #b45309;"></i>
+            </div>
+            <div class="flex-grow-1">
+              <div class="fw-semibold text-dark">Best Forward Award 2024</div>
+              <div class="small text-secondary">Elite Sports Academy</div>
+              <div class="small text-secondary">Aug 30, 2024</div>
+            </div>
+            <button class="btn btn-green btn-sm">
+              <i class="ri-download-line"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6">
+          <div class="border rounded-4 p-3 d-flex align-items-start gap-3">
+            <div class="rounded-3 d-flex align-items-center justify-content-center" style="width: 48px; height: 48px; background-color: #fef3c7;">
+              <i class="ri-award-line fs-4" style="color: #b45309;"></i>
+            </div>
+            <div class="flex-grow-1">
+              <div class="fw-semibold text-dark">Advanced Tactics Certification</div>
+              <div class="small text-secondary">International Football Association</div>
+              <div class="small text-secondary">May 31, 2024</div>
+            </div>
+            <button class="btn btn-green btn-sm">
+              <i class="ri-download-line"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6">
+          <div class="border rounded-4 p-3 d-flex align-items-start gap-3">
+            <div class="rounded-3 d-flex align-items-center justify-content-center" style="width: 48px; height: 48px; background-color: #fef3c7;">
+              <i class="ri-award-line fs-4" style="color: #b45309;"></i>
+            </div>
+            <div class="flex-grow-1">
+              <div class="fw-semibold text-dark">Team Captain Leadership Certificate</div>
+              <div class="small text-secondary">Youth Development Program</div>
+              <div class="small text-secondary">Dec 20, 2024</div>
+            </div>
+            <button class="btn btn-green btn-sm">
+              <i class="ri-download-line"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6">
+          <div class="border rounded-4 p-3 d-flex align-items-start gap-3">
+            <div class="rounded-3 d-flex align-items-center justify-content-center" style="width: 48px; height: 48px; background-color: #fef3c7;">
+              <i class="ri-award-line fs-4" style="color: #b45309;"></i>
+            </div>
+            <div class="flex-grow-1">
+              <div class="fw-semibold text-dark">Sports Excellence Award</div>
+              <div class="small text-secondary">National Sports Council</div>
+              <div class="small text-secondary">Jul 15, 2024</div>
+            </div>
+            <button class="btn btn-green btn-sm">
+              <i class="ri-download-line"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6">
+          <div class="border rounded-4 p-3 d-flex align-items-start gap-3">
+            <div class="rounded-3 d-flex align-items-center justify-content-center" style="width: 48px; height: 48px; background-color: #fef3c7;">
+              <i class="ri-award-line fs-4" style="color: #b45309;"></i>
+            </div>
+            <div class="flex-grow-1">
+              <div class="fw-semibold text-dark">Fitness &amp; Conditioning Level 3</div>
+              <div class="small text-secondary">Sports Medicine Institute</div>
+              <div class="small text-secondary">Jun 10, 2024</div>
+            </div>
+            <button class="btn btn-green btn-sm">
+              <i class="ri-download-line"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6">
+          <div class="border rounded-4 p-3 d-flex align-items-start gap-3">
+            <div class="rounded-3 d-flex align-items-center justify-content-center" style="width: 48px; height: 48px; background-color: #fef3c7;">
+              <i class="ri-award-line fs-4" style="color: #b45309;"></i>
+            </div>
+            <div class="flex-grow-1">
+              <div class="fw-semibold text-dark">Top Scorer Recognition</div>
+              <div class="small text-secondary">Summer Elite Training Camp</div>
+              <div class="small text-secondary">Aug 25, 2024</div>
+            </div>
+            <button class="btn btn-green btn-sm">
+              <i class="ri-download-line"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card border-0 shadow-sm rounded-4">
+    <div class="card-body">
+      <h3 class="h6 fw-bold text-dark mb-3">Social Media &amp; Streaming</h3>
+      <div class="row g-3">
+        <div class="col-6 col-md-3">
+          <button class="btn btn-outline-secondary w-100 py-3">
+            <i class="ri-instagram-line fs-3 d-block mb-2" style="color: #db2777;"></i>
+            <div class="small fw-medium text-dark">Instagram</div>
+            <div class="small text-secondary">&#64;marcus_sports</div>
+          </button>
+        </div>
+        <div class="col-6 col-md-3">
+          <button class="btn btn-outline-secondary w-100 py-3">
+            <i class="ri-twitter-x-line fs-3 d-block mb-2 text-dark"></i>
+            <div class="small fw-medium text-dark">Twitter</div>
+            <div class="small text-secondary">&#64;marcusrodriguez</div>
+          </button>
+        </div>
+        <div class="col-6 col-md-3">
+          <button class="btn btn-outline-secondary w-100 py-3">
+            <i class="ri-youtube-line fs-3 d-block mb-2 text-danger"></i>
+            <div class="small fw-medium text-dark">YouTube</div>
+            <div class="small text-secondary">Marcus Sports</div>
+          </button>
+        </div>
+        <div class="col-6 col-md-3">
+          <button class="btn btn-outline-secondary w-100 py-3">
+            <i class="ri-twitch-line fs-3 d-block mb-2" style="color: #7c3aed;"></i>
+            <div class="small fw-medium text-dark">Twitch</div>
+            <div class="small text-secondary">marcus_live</div>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

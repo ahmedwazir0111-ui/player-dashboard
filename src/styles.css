@@ -1,0 +1,82 @@
+/* You can add global styles to this file, and also import other style files */
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+html, body {
+  margin: 0;
+  line-height: 1.5;
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  -webkit-tap-highlight-color: transparent;
+}
+
+.nav-pills .nav-link {
+  background-color: #f3f4f6;
+  color: #000000;
+  border-radius: 999px;
+}
+
+.nav-pills .nav-link:hover {
+  background-color: #0E7A63;
+  color: #000000;
+}
+
+.nav-pills .nav-link.active {
+  background-color: #0E7A63;
+  color: #000000;
+}
+
+.btn-green {
+  background-color: #0E7A63;
+  border-color: #0E7A63;
+  color: #ffffff;
+}
+
+.btn-green:hover {
+  background-color: #0b5a49;
+  border-color: #0b5a49;
+  color: #ffffff;
+}
+
+.btn-green-outline {
+  background-color: #ffffff;
+  border-color: #d1d5db;
+  color: #111827;
+}
+
+.btn-green-outline:hover {
+  background-color: #e5e7eb;
+  border-color: #e5e7eb;
+  color: #111827;
+}
+
+.message-me {
+  background-color: #0E7A63;
+  color: #ffffff;
+  border-color: transparent;
+  margin-left: auto;
+}
+
+.icon-btn {
+  background-color: transparent;
+}
+
+.icon-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.list-group-item.active {
+  background-color: #0E7A63;
+  border-color: #0E7A63;
+  color: #ffffff;
+}
+
+.rounded-4 {
+  border-radius: 1rem;
+}
+
+.object-fit-cover {
+  object-fit: cover;
+}
+
+.bg-opacity-10 {
+  --bs-bg-opacity: 0.1;
+}
